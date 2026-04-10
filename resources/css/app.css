@@ -8,6 +8,7 @@
 @theme {
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-default: 'Plus Jakarta Sans'
     --font-headline: 'Plus Jakarta Sans';
     --font-body: 'Be Vietnam Pro';
     --font-label: 'Be Vietnam Pro';
@@ -18,7 +19,7 @@
     --color-inverse-surface: #2f3130;
     --color-secondary: #585d77;
     --color-tertiary-container: #00a7cb;
-    --color-on-tertiary: #ffffff;
+    --color-on-tertiary: #ffffff;#
     --color-primary-container: #ff6b35;
     --color-primary-fixed-dim: #ffb59d;
     --color-on-surface: #1a1c1b;
